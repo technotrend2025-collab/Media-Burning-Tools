@@ -1,0 +1,87 @@
+Sum of ALL "Total price" column for all 2,115 orders
+```
+
+**2. Total Net Price (💵 1,187,999.00)**
+```
+Sum of ALL "Net price" column for all orders
+```
+
+**3. Delivered Revenue (✨ 395,774.00)**
+```
+Sum of "Total price" ONLY for orders with status "Delivered" or "Complete"
+This is money you actually received from successful orders
+```
+
+**4. Revenue at Risk (🔴 683,656.00)**
+```
+Sum of "Total price" for orders with status "Cancelled" or "Returned"
+This is money you lost from failed orders
+```
+
+---
+
+### **Cost Metrics:**
+
+**5. Total Shipping Cost (🚚 125,730.00)**
+```
+Sum of ALL "Shipping Cost" column
+```
+
+**6. Total Commission (🤝 373,219.00)**
+```
+Sum of ALL "Affiliate commission" column
+```
+
+---
+
+### **Profit Metrics:**
+
+**7. Total Profit (💎 689,050.00)**
+```
+Total Net Price - Total Shipping Cost - Total Commission
+1,187,999 - 125,730 - 373,219 = 689,050
+```
+
+**8. Delivered Profit (🌟 208,070.00)**
+```
+Delivered Net Price - Delivered Shipping - Delivered Commission
+(Only from "Delivered" or "Complete" orders)
+```
+
+**9. Profit Margin (📊 58.00%)**
+```
+(Total Profit / Total Net Price) × 100
+(689,050 / 1,187,999) × 100 = 58%
+```
+
+---
+
+### **Average Metrics:**
+
+**10. Avg Order Value (📈 620.79)**
+```
+Total Revenue / Total Orders
+1,312,974 / 2,115 = 620.79
+```
+
+**11. Avg Profit/Order (💸 325.79)**
+```
+Total Profit / Total Orders
+689,050 / 2,115 = 325.79
+```
+
+**12. Avg Delivered Profit (⭐ 317.66)**
+```
+Delivered Profit / Number of Delivered Orders
+208,070 / 655 delivered orders = 317.66
+(This assumes you have 655 orders with "Delivered" or "Complete" status)
+```
+
+---
+
+### **Performance Metrics:**
+
+**13. Delivery Rate (✅ 31.0%)**
+```
+(Number of Delivered Orders / Total Orders) × 100
+(655 / 2,115) × 100 = 31%
